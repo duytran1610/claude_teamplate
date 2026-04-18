@@ -1,0 +1,7 @@
+interface:
+  display_name: "08-optimization agent"
+  short_description: "Agent for 08-optimization workflows"
+  default_prompt: "Use $08-optimization to handle this request by following the 08-optimization skill workflow."
+
+policy:
+  allow_implicit_invocation: true

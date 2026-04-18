@@ -1,0 +1,7 @@
+interface:
+  display_name: "19-build-app agent"
+  short_description: "Agent for 19-build-app workflows"
+  default_prompt: "Use $19-build-app to handle this request by following the 19-build-app skill workflow."
+
+policy:
+  allow_implicit_invocation: true

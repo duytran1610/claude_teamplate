@@ -1,0 +1,7 @@
+interface:
+  display_name: "13-fix agent"
+  short_description: "Agent for 13-fix workflows"
+  default_prompt: "Use $13-fix to handle this request by following the 13-fix skill workflow."
+
+policy:
+  allow_implicit_invocation: true

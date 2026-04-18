@@ -1,0 +1,7 @@
+interface:
+  display_name: "ntd237 agent"
+  short_description: "Agent for all skill workflows"
+  default_prompt: "Use $all to handle this request by following the all skill workflow."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "09-refactor agent"
+  short_description: "Agent for 09-refactor workflows"
+  default_prompt: "Use $09-refactor to handle this request by following the 09-refactor skill workflow."
+
+policy:
+  allow_implicit_invocation: true

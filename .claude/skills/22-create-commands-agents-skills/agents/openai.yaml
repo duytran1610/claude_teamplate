@@ -1,0 +1,7 @@
+interface:
+  display_name: "22-create-commands-agents-skills agent"
+  short_description: "Agent for 22-create-commands-agents-skills workflows"
+  default_prompt: "Use $22-create-commands-agents-skills to handle this request by following the 22-create-commands-agents-skills skill workflow."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "04-research agent"
+  short_description: "Agent for 04-research workflows"
+  default_prompt: "Use $04-research to handle this request by following the 04-research skill workflow."
+
+policy:
+  allow_implicit_invocation: true

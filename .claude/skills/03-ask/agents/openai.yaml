@@ -1,0 +1,7 @@
+interface:
+  display_name: "03-ask agent"
+  short_description: "Agent for 03-ask workflows"
+  default_prompt: "Use $03-ask to handle this request by following the 03-ask skill workflow."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "10-ui-design agent"
+  short_description: "Agent for 10-ui-design workflows"
+  default_prompt: "Use $10-ui-design to handle this request by following the 10-ui-design skill workflow."
+
+policy:
+  allow_implicit_invocation: true

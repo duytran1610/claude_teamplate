@@ -1,0 +1,7 @@
+interface:
+  display_name: "25-commands-agents-skills-benchmark agent"
+  short_description: "Agent for 25-commands-agents-skills-benchmark workflows"
+  default_prompt: "Use $25-commands-agents-skills-benchmark to handle this request by following the 25-commands-agents-skills-benchmark skill workflow."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "06-project-overview agent"
+  short_description: "Agent for 06-project-overview workflows"
+  default_prompt: "Use $06-project-overview to handle this request by following the 06-project-overview skill workflow."
+
+policy:
+  allow_implicit_invocation: true

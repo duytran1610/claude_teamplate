@@ -1,0 +1,7 @@
+interface:
+  display_name: "02-brainstorm agent"
+  short_description: "Agent for 02-brainstorm workflows"
+  default_prompt: "Use $02-brainstorm to handle this request by following the 02-brainstorm skill workflow."
+
+policy:
+  allow_implicit_invocation: true

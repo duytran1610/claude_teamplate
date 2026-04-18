@@ -1,0 +1,7 @@
+interface:
+  display_name: "16-test agent"
+  short_description: "Agent for 16-test workflows"
+  default_prompt: "Use $16-test to handle this request by following the 16-test skill workflow."
+
+policy:
+  allow_implicit_invocation: true

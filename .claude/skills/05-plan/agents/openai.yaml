@@ -1,0 +1,7 @@
+interface:
+  display_name: "05-plan agent"
+  short_description: "Agent for 05-plan workflows"
+  default_prompt: "Use $05-plan to handle this request by following the 05-plan skill workflow."
+
+policy:
+  allow_implicit_invocation: true

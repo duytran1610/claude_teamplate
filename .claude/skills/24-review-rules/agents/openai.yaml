@@ -1,0 +1,7 @@
+interface:
+  display_name: "24-review-rules agent"
+  short_description: "Agent for 24-review-rules workflows"
+  default_prompt: "Use $24-review-rules to handle this request by following the 24-review-rules skill workflow."
+
+policy:
+  allow_implicit_invocation: true

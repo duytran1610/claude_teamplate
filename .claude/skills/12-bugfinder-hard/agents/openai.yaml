@@ -1,0 +1,7 @@
+interface:
+  display_name: "12-bugfinder-hard agent"
+  short_description: "Agent for 12-bugfinder-hard workflows"
+  default_prompt: "Use $12-bugfinder-hard to handle this request by following the 12-bugfinder-hard skill workflow."
+
+policy:
+  allow_implicit_invocation: true

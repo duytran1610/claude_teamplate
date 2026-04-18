@@ -1,0 +1,7 @@
+interface:
+  display_name: "17-review agent"
+  short_description: "Agent for 17-review workflows"
+  default_prompt: "Use $17-review to handle this request by following the 17-review skill workflow."
+
+policy:
+  allow_implicit_invocation: true

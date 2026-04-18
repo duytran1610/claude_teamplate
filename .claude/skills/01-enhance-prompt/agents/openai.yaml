@@ -1,0 +1,7 @@
+interface:
+  display_name: "01-enhance-prompt agent"
+  short_description: "Agent for 01-enhance-prompt workflows"
+  default_prompt: "Use $01-enhance-prompt to handle this request by following the 01-enhance-prompt skill workflow."
+
+policy:
+  allow_implicit_invocation: true

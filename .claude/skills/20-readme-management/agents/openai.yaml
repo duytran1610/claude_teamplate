@@ -1,0 +1,7 @@
+interface:
+  display_name: "20-readme-management agent"
+  short_description: "Agent for 20-readme-management workflows"
+  default_prompt: "Use $20-readme-management to handle this request by following the 20-readme-management skill workflow."
+
+policy:
+  allow_implicit_invocation: true

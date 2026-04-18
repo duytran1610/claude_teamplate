@@ -1,0 +1,7 @@
+interface:
+  display_name: "21-code-explanation agent"
+  short_description: "Agent for 21-code-explanation workflows"
+  default_prompt: "Use $21-code-explanation to handle this request by following the 21-code-explanation skill workflow."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,7 @@
+interface:
+  display_name: "15-debug agent"
+  short_description: "Agent for 15-debug workflows"
+  default_prompt: "Use $15-debug to handle this request by following the 15-debug skill workflow."
+
+policy:
+  allow_implicit_invocation: true

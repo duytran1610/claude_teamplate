@@ -1,0 +1,7 @@
+interface:
+  display_name: "07-add-feature agent"
+  short_description: "Agent for 07-add-feature workflows"
+  default_prompt: "Use $07-add-feature to handle this request by following the 07-add-feature skill workflow."
+
+policy:
+  allow_implicit_invocation: true

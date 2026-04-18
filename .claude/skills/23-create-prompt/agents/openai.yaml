@@ -1,0 +1,7 @@
+interface:
+  display_name: "23-create-prompt agent"
+  short_description: "Agent for 23-create-prompt workflows"
+  default_prompt: "Use $23-create-prompt to handle this request by following the 23-create-prompt skill workflow."
+
+policy:
+  allow_implicit_invocation: true

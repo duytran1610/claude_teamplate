@@ -1,0 +1,7 @@
+interface:
+  display_name: "27-compact agent"
+  short_description: "Agent for 27-compact workflows"
+  default_prompt: "Use $27-compact to handle this request by following the 27-compact skill workflow."
+
+policy:
+  allow_implicit_invocation: true

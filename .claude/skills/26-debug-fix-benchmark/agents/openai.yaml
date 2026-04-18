@@ -1,0 +1,7 @@
+interface:
+  display_name: "26-debug-fix-benchmark agent"
+  short_description: "Agent for 26-debug-fix-benchmark workflows"
+  default_prompt: "Use $26-debug-fix-benchmark to handle this request by following the 26-debug-fix-benchmark skill workflow."
+
+policy:
+  allow_implicit_invocation: true

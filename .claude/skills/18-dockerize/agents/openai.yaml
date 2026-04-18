@@ -1,0 +1,7 @@
+interface:
+  display_name: "18-dockerize agent"
+  short_description: "Agent for 18-dockerize workflows"
+  default_prompt: "Use $18-dockerize to handle this request by following the 18-dockerize skill workflow."
+
+policy:
+  allow_implicit_invocation: true

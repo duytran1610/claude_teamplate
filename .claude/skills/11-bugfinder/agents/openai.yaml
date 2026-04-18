@@ -1,0 +1,7 @@
+interface:
+  display_name: "11-bugfinder agent"
+  short_description: "Agent for 11-bugfinder workflows"
+  default_prompt: "Use $11-bugfinder to handle this request by following the 11-bugfinder skill workflow."
+
+policy:
+  allow_implicit_invocation: true
